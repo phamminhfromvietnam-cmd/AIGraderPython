@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog, scrolledtext
-from PIL import Image, ImageTk
+from PIL import Image
 from google import genai
 
 MODEL_ID = "gemini-3.5-flash-lite"
